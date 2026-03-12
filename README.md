@@ -1,1 +1,1 @@
-# Dynamic-analysis-for
+# Dynamic analysis enhances issue resolution
